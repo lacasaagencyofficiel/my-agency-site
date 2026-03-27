@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="La Casa Agency - Premium Creative Agency in Morocco. Specializing in Branding, Digital Marketing, Photography, and Audiovisual Production.">
+    <meta name="keywords"
+        content="agence marketing Maroc, studio photo Maroc, production audiovisuelle Maroc, digital agency Morocco, creative agency, luxe, branding">
+    <meta name="author" content="La Casa Agency">
+    <title>LA CASA AGENCY | Premium Creative Studio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/image_0.png" alt="La Casa Agency" class="nav-logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="#portfolio" data-i18n="nav_work">Work</a></li>
+                <li><a href="journal.html" data-i18n="nav_journal">Journal</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-switch">
+                    <span class="active" data-lang="en">EN</span>
+                    <span data-lang="fr">FR</span>
+                    <span data-lang="ar">AR</span>
+                </div>
+                <button class="btn-primary small" data-i18n="nav_letstalk">Let's Talk</button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="video-overlay"></div>
+        <canvas id="hero-sequence" class="hero-video"></canvas>
+
+        <!-- Hero text removed as requested -->
+        <!-- <div class="container hero-content">
+            <h1 class="hero-heading fade-up" data-i18n="hero_title">
+                <span class="text-brand">ELEVATING</span><br>
+                CINEMATIC VISION
+            </h1>
+            <p class="hero-subline fade-up delay-1" data-i18n="hero_subline">Premium Audiovisual Studio & Creative
+                Agency.</p>
+            <div class="hero-btns fade-up delay-2">
+                <a href="#contact" class="btn-primary" data-i18n="hero_start">Start Project</a>
+                <a href="#portfolio" class="btn-outline" data-i18n="nav_work">View Portfolio</a>
+            </div>
+        </div> -->
+
+        <div class="scroll-indicator">
+            <span data-i18n="hero_explore">Explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Latest Projects Section -->
+    <section id="latest-projects" class="latest-projects-section dark-bg">
+        <div class="container">
+            <div class="section-header flex-header">
+                <div>
+                    <h4 class="section-subtitle" data-i18n="latest_projects_subtitle">Showcase</h4>
+                    <h2 class="section-title">Latest <span class="text-brand">Projects</span></h2>
+                </div>
+                <a href="projects.html" class="btn-link"><span data-i18n="view_all_projects">Voir Tous les Projets</span> <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div id="latest-projects-grid" class="projects-grid">
+                <div class="loading-spinner"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Section Divider -->
+    <div class="section-vignette-divider"></div>
+
+    <!-- Portfolio Section (Masterpieces) -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <div class="section-header flex-header">
+                <div>
+                    <h4 class="section-subtitle" data-i18n="work_subtitle">Selected Work</h4>
+                    <h2 class="section-title" data-i18n="work_title">Our <span class="text-brand">Masterpieces</span>
+                    </h2>
+                </div>
+                <a href="#" class="btn-link"><span data-i18n="work_view_all">View All Projects</span> <i
+                        class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Masterpiece 3D Showcase -->
+            <div class="showcase-wrapper">
+                <div id="showcase-track" class="showcase-track">
+                    <div class="loading-spinner"></div>
+                </div>
+            </div>
+            <div id="showcase-nav" class="showcase-nav"></div>
+        </div>
+    </section>
+
+
+
+    <!-- About Section -->
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-text fade-in-left">
+                    <h4 class="section-subtitle" data-i18n="about_subtitle">Who We Are</h4>
+                    <h2 class="section-title" data-i18n="about_title">The Art of <span
+                            class="text-brand">Storytelling</span></h2>
+                    <p class="lead" data-i18n="about_lead">From the heart of Morocco to the global stage, we fuse
+                        tradition with digital innovation.</p>
+                    <p data-i18n="about_desc">La Casa Agency is more than a studio; it's a creative powerhouse where
+                        digital marketing meets cinematic excellence. We combine photography, AI, branding, and
+                        audiovisual production to craft narratives that resonate.</p>
+
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" id="dynamic-stat-brands">50+</span>
+                            <span class="stat-label" data-i18n="stat_brands">Brands Elevated</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="dynamic-stat-years">5yrs</span>
+                            <span class="stat-label" data-i18n="stat_excellence">Creative Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-image fade-in-right">
+                    <div class="image-wrapper glass-border">
+                        <img id="dynamic-about-image" src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Creative Studio Office">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section dark-bg">
+        <div class="container">
+            <div class="section-header text-center">
+                <h4 class="section-subtitle" data-i18n="services_subtitle">Our Expertise</h4>
+                <h2 class="section-title">Exclusive <span class="text-brand">Services</span></h2>
+            </div>
+
+            <div id="services-grid" class="services-grid">
+                <!-- Dynamically loaded from services.json -->
+                <div class="loading-spinner"></div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Testimonials -->
+    <section class="testimonials-section dark-bg">
+        <div class="container">
+            <h2 class="section-title text-center" data-i18n="testimonials_title">Client <span
+                    class="text-brand">Stories</span></h2>
+            <div class="testimonials-wrapper">
+                <div class="testimonial-card glass">
+                    <div class="stars">★★★★★</div>
+                    <p>"La Casa transformed our brand image completely. The level of detail and 'cinematic' quality they
+                        bring is unmatched in Morocco."</p>
+                    <div class="client-info">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+                        <div>
+                            <h4>Karim Benjelloun</h4>
+                            <span data-i18n="client_role_ceo">CEO, Atlas Luxury</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass">
+                    <div class="stars">★★★★★</div>
+                    <p>"Professional, creative, and futuristic. Their AI integration in our content strategy saved us
+                        months of work."</p>
+                    <div class="client-info">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client">
+                        <div>
+                            <h4>Sarah Amrani</h4>
+                            <span data-i18n="client_role_founder">Founder, Glow Cosmetics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h4 class="section-subtitle" data-i18n="blog_subtitle">Insights</h4>
+                <h2 class="section-title" data-i18n="blog_title">Latest <span class="text-brand">News</span></h2>
+            </div>
+            <!-- FRMF Style Slider Container -->
+            <div class="blog-slider-wrapper">
+                <div id="blog-container" class="blog-slider">
+                    <!-- Articles will be dynamically loaded here as .blog-card-frmf -->
+                </div>
+            </div>
+            
+            <!-- Slider Controls -->
+            <div class="slider-hint">
+                <span data-i18n="drag_to_explore"><i class="fas fa-arrows-left-right"></i> Drag or Scroll to explore</span>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .blog-section { padding: 100px 0; background: #050505; }
+        .blog-slider-wrapper {
+            position: relative;
+            width: 100%;
+            margin-top: 50px;
+        }
+        .blog-slider {
+            display: flex;
+            gap: 25px;
+            overflow-x: auto;
+            padding: 20px 0 40px;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none; /* Firefox */
+            -ms-overflow-style: none; /* IE/Edge */
+            -webkit-overflow-scrolling: touch;
+            cursor: grab;
+        }
+        .blog-slider.active-drag {
+            cursor: grabbing;
+            scroll-snap-type: none; /* Disable snap while dragging */
+        }
+        .blog-slider::-webkit-scrollbar { display: none; /* Chrome/Safari */ }
+
+        /* FRMF Professional Card Style */
+        .blog-card-frmf {
+            flex: 0 0 380px;
+            background: #fff;
+            border-radius: 24px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            scroll-snap-align: start;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            text-decoration: none;
+            color: #111;
+        }
+        .blog-card-frmf:hover { 
+            background: var(--gold); 
+            transform: translateY(-8px);
+            color: #000;
+        }
+        .blog-card-frmf:hover h3, 
+        .blog-card-frmf:hover p, 
+        .blog-card-frmf:hover span {
+            color: #000 !important;
+        }
+        .blog-card-frmf * { transition: 0.3s ease; }
+        
+        .blog-card-meta {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 8px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .blog-card-frmf:hover .blog-card-meta { color: #000; opacity: 0.8; }
+
+        .blog-card-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.4;
+            color: #000;
+            margin-bottom: 20px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            line-clamp: 2; /* Added for compatibility */
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            height: 3.5rem; /* Fixed height for alignment */
+            transition: color 0.3s;
+        }
+        .blog-card-frmf:hover .blog-card-title { color: #000; }
+        .blog-card-image-wrap {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+            border-radius: 18px;
+        }
+        .blog-card-image-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+        .blog-card-frmf:hover .blog-card-image-wrap img { transform: scale(1.1); }
+
+        .slider-hint {
+            text-align: center;
+            margin-top: 20px;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            opacity: 0.6;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 768px) {
+            .blog-card-frmf { flex: 0 0 85vw; }
+            .blog-slider { padding-left: 5vw; padding-right: 5vw; }
+        }
+    </style>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h2 class="section-title" data-i18n="contact_title">Let's Create <span
+                            class="text-brand">Magic</span></h2>
+                    <p data-i18n="contact_lead">Ready to elevate your brand? Visit us or drop a message.</p>
+
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <i class="fas fa-location-dot text-brand"></i>
+                            <div>
+                                <h5 data-i18n="visit_us">Visit Us</h5>
+                                <p id="dynamic-contact-address">123 Marina Boulevard, Casablanca, Morocco</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone text-brand"></i>
+                            <div>
+                                <h5 data-i18n="call_us">Call Us</h5>
+                                <p id="dynamic-contact-phone">+212 600 000 000</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope text-brand"></i>
+                            <div>
+                                <h5 data-i18n="email_us">Email Us</h5>
+                                <p id="dynamic-contact-email">contact@lacasa.agency</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-wrapper glass-border">
+                        <!-- Simple Map Placeholder -->
+                        <iframe id="dynamic-map-url"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106376.73297384668!2d-7.669871035650634!3d33.5731104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7cd4778aa113b%3A0xb12219c7f4794153!2sCasablanca%2C%20Morocco!5e0!3m2!1sen!2sus!4v1683823432342!5m2!1sen!2sus"
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper glass">
+                    <form id="contact-form" class="contact-form" onsubmit="submitContactForm(event)">
+                        <div class="form-group">
+                            <label data-i18n="form_name">Name</label>
+                            <input type="text" placeholder="Your Name" data-i18n-placeholder="ph_name">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_email">Email</label>
+                            <input type="email" placeholder="Your Email" data-i18n-placeholder="ph_email">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_service">Service Interest</label>
+                            <select>
+                                <option data-i18n="opt_audit">Creative Audit</option>
+                                <option data-i18n="opt_digital">Digital Marketing</option>
+                                <option data-i18n="opt_production">Audiovisual Production</option>
+                                <option data-i18n="opt_branding">Branding</option>
+                                <option data-i18n="opt_web">Web Design</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_message">Message</label>
+                            <textarea rows="4" placeholder="Tell us about your project"
+                                data-i18n-placeholder="ph_message"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary full-width" data-i18n="form_send">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="partners-section">
+        <div class="container marquee-header text-center">
+            <h4 class="section-subtitle" data-i18n="partners_subtitle">Collaborations</h4>
+            <h2 class="section-title" data-i18n="partners_title">Our Trusted <span class="text-brand">Partners</span></h2>
+        </div>
+        
+        <div class="marquee-area">
+            <!-- Row 1: Right -->
+            <div class="marquee-line marquee-right">
+                <div id="marquee-row-1" class="marquee-row-container" style="display:flex; gap:20px;">
+                    <!-- JS populated -->
+                </div>
+            </div>
+
+            <!-- Row 2: Left -->
+            <div class="marquee-line marquee-left">
+                <div id="marquee-row-2" class="marquee-row-container" style="display:flex; gap:20px;">
+                    <!-- JS populated -->
+                </div>
+            </div>
+
+            <!-- Row 3: Right -->
+            <div class="marquee-line marquee-right">
+                <div id="marquee-row-3" class="marquee-row-container" style="display:flex; gap:20px;">
+                    <!-- JS populated -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Style for Partners -->
+    <style>
+        .partners-section {
+            padding: 100px 0;
+            background: #050505;
+            overflow: hidden;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .marquee-header { margin-bottom: 60px; }
+        .marquee-area {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .marquee-line {
+            display: flex;
+            width: fit-content;
+            gap: 20px;
+        }
+        .marquee-content {
+            display: flex;
+            gap: 20px;
+            flex-shrink: 0;
+        }
+        .partner-card {
+            width: 200px;
+            height: 100px;
+            background: #fff;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .partner-card img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            filter: none; /* REMOVED GRAYSCALE */
+            opacity: 0.95;
+            transition: 0.3s;
+        }
+        .partner-card:hover img { opacity: 1; transform: scale(1.05); }
+        .partner-card:hover { transform: translateY(-5px); }
+
+        /* Animations */
+        .marquee-anim-right {
+            animation: scroll-right 40s linear infinite;
+        }
+        .marquee-anim-left {
+            animation: scroll-left 40s linear infinite;
+        }
+
+        @keyframes scroll-left {
+            from { transform: translateX(0); }
+            to { transform: translateX(-100%); }
+        }
+        @keyframes scroll-right {
+            from { transform: translateX(-100%); }
+            to { transform: translateX(0); }
+        }
+
+        /* Pause on Hover */
+        .marquee-line:hover .marquee-content {
+            animation-play-state: paused;
+        }
+
+        @media (max-width: 768px) {
+            .partner-card { width: 140px; height: 75px; padding: 10px; }
+            .partners-section { padding: 60px 0; }
+        }
+    </style>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="assets/images/image_0.png" alt="La Casa Agency" class="footer-logo-img">
+            </div>
+            <div class="footer-links">
+                <a href="#" class="dynamic-social-ig">Instagram</a>
+                <a href="#" class="dynamic-social-in">LinkedIn</a>
+                <a href="#" class="dynamic-social-be">Behance</a>
+                <a href="#" class="dynamic-social-wa">WhatsApp</a>
+            </div>
+            <div class="footer-copy dynamic-footer-text">
+                &copy; 2026 La Casa Agency. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

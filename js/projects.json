@@ -1,0 +1,47 @@
+[
+    {
+        "id": "project-1774570916150",
+        "title": "Charaf Ahmed Kelma",
+        "category": "Cinematic Production",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yJzdDqdlc2s&list=RDyJzdDqdlc2s&start_radio=1",
+        "description": "",
+        "client": "Atlas Films",
+        "size": "tall",
+        "image": "assets/portfolio/lacasa-gemini-3-pro-image-preview_b_ØªØ¹Ø¯ÙÙ_Ø§Ø¶Ø§Ø¡Ø©_Ø§ÙØ®ÙÙÙØ©_-1774570907017-278618932.png",
+        "featured": false,
+        "media": [
+            "assets/portfolio/lacasa-gemini-3-pro-image-preview_b_ØªØ¹Ø¯ÙÙ_Ø§Ø¶Ø§Ø¡Ø©_Ø§ÙØ®ÙÙÙØ©_-1774570907017-278618932.png"
+        ],
+        "metrics": {}
+    },
+    {
+        "id": "project-1774570745519",
+        "title": "Documentaire Distillation de l'eau de rose",
+        "category": "Cinematic Production",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z0a3IeggP2E",
+        "description": "",
+        "client": "Atlas Films",
+        "size": "tall",
+        "image": "assets/portfolio/lacasa-1768503763809-019bc309-157a-7cc8-952c-4f982db0c474-1774570731714-469790474.png",
+        "featured": false,
+        "media": [
+            "assets/portfolio/lacasa-1768503763809-019bc309-157a-7cc8-952c-4f982db0c474-1774570731714-469790474.png"
+        ],
+        "metrics": {}
+    },
+    {
+        "id": "project-1774570613910",
+        "title": "Rafi Ben Ayad Issawa MIX",
+        "category": "clip vedio",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m4TkuSVvrio&list=RDm4TkuSVvrio&start_radio=1",
+        "description": "",
+        "client": "rafik ben ayad",
+        "size": "tall",
+        "image": "assets/portfolio/lacasa-1774368969121-019d20a0-5d52-703d-971a-c98ae81fa792-1774570565740-286277197.png",
+        "featured": false,
+        "media": [
+            "assets/portfolio/lacasa-1774368969121-019d20a0-5d52-703d-971a-c98ae81fa792-1774570565740-286277197.png"
+        ],
+        "metrics": {}
+    }
+]

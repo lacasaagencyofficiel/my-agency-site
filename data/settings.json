@@ -1,0 +1,27 @@
+{
+    "site_name": "LA CASA AGENCY",
+    "site_tagline": "Premium Creative Studio",
+    "contact_email": "lacasaagencyofficiel@gmail.com",
+    "contact_phone": "+212 728685534",
+    "contact_address": "Boulevard Hassan II, Fès, Morocco",
+    "about_image": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "stat_brands": "50+",
+    "stat_years": "5yrs",
+    "footer_text": "&copy; {year} LA CASA AGENCY. All Rights Reserved.",
+    "map_url": "",
+    "social_links": {
+        "instagram": "https://www.instagram.com/lacasa.agency?igsh=MTdkYzdwZDEyZmRhcw%3D%3D&utm_source=qr",
+        "whatsapp": "https://wa.me/message/BSHL4I2FHE7YP1",
+        "linkedin": "",
+        "behance": ""
+    },
+    "seo": {
+        "default_title": "LA CASA AGENCY | Premium Creative Studio",
+        "default_description": "La Casa Agency - Premium Creative Agency in Morocco. Specializing in Branding, Digital Marketing, Photography, and Audiovisual Production.",
+        "keywords": "agence marketing Maroc, studio photo Maroc, production audiovisuelle Maroc, digital agency Morocco, creative agency, luxe, branding"
+    },
+    "theme": {
+        "primary_color": "#e0970c",
+        "bg_color": "#050505"
+    }
+}

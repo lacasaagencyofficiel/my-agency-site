@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Casa Agency - Premium Creative Agency" id="meta-description">
+    <title id="page-title">Loading... | LA CASA AGENCY</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .page-header {
+            padding: 150px 0 50px;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(5,5,5,1) 0%, rgba(5,5,5,0) 100%);
+        }
+        
+        .page-content-renderer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-color, #fff);
+        }
+        
+        .page-content-renderer h1, .page-content-renderer h2, .page-content-renderer h3 {
+            font-family: var(--font-heading, 'Cinzel', serif);
+            color: var(--brand-color, #D4AF37);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .page-content-renderer p {
+            margin-bottom: 1.5rem;
+        }
+        
+        .page-content-renderer img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 1px solid var(--glass-border, rgba(255,255,255,0.1));
+        }
+
+        .page-content-renderer ul {
+            margin-bottom: 1.5rem;
+            padding-left: 20px;
+        }
+        
+        .page-content-renderer li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body class="dark-bg">
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/image_0.png" alt="La Casa Agency" class="nav-logo-img">
+            </a>
+            <ul class="nav-links">
+                <!-- Dynamically loaded -->
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-switch">
+                    <span class="active" data-lang="en">EN</span>
+                    <span data-lang="fr">FR</span>
+                    <span data-lang="ar">AR</span>
+                </div>
+                <a href="index.html#contact" class="btn-primary small" data-i18n="nav_letstalk">Let's Talk</a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header" id="dynamic-page-header" style="display:none;">
+        <div class="container">
+            <h1 class="hero-heading" id="dynamic-title" style="font-size:3rem;"></h1>
+        </div>
+    </header>
+
+    <section class="page-content-section" style="min-height: 50vh;">
+        <div class="container" id="dynamic-content-container">
+            <div class="loading-spinner" style="margin: 100px auto;"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="assets/images/image_0.png" alt="La Casa Agency" class="footer-logo-img">
+            </div>
+            <div class="footer-links">
+                <a href="#" class="dynamic-social-ig">Instagram</a>
+                <a href="#" class="dynamic-social-in">LinkedIn</a>
+                <a href="#" class="dynamic-social-be">Behance</a>
+                <a href="#" class="dynamic-social-wa">WhatsApp</a>
+            </div>
+            <div class="footer-copy dynamic-footer-text">
+                &copy; 2026 La Casa Agency. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const slug = urlParams.get('slug');
+            const contentContainer = document.getElementById('dynamic-content-container');
+            
+            if (!slug) {
+                document.getElementById('page-title').innerText = 'Page Not Found';
+                contentContainer.innerHTML = '<h2 style="text-align:center; margin-top:100px; color:var(--danger);">404 - Page Not Found</h2><p style="text-align:center;"><a href="index.html" style="color:var(--brand-color);">Return Home</a></p>';
+                return;
+            }
+
+            try {
+                const res = await fetch('/api/pages');
+                if (!res.ok) throw new Error('Failed to fetch pages');
+                const pages = await res.json();
+                
+                const pageData = pages.find(p => p.slug === slug);
+                if (!pageData) throw new Error('Page not found');
+                
+                // Set SEO
+                document.getElementById('page-title').innerText = (pageData.seo_title || pageData.title) + ' | LA CASA AGENCY';
+                if (pageData.seo_description) {
+                    document.getElementById('meta-description').setAttribute('content', pageData.seo_description);
+                }
+                
+                // Show Header & Title
+                document.getElementById('dynamic-title').innerText = pageData.title;
+                document.getElementById('dynamic-page-header').style.display = 'block';
+                
+                // Inject Content
+                contentContainer.className = 'container page-content-renderer';
+                contentContainer.innerHTML = pageData.content || '<p>Content is being updated.</p>';
+                
+            } catch (err) {
+                console.error(err);
+                document.getElementById('page-title').innerText = 'Error';
+                contentContainer.innerHTML = '<h2 style="text-align:center; margin-top:100px; color:var(--danger);">Error loading page</h2><p style="text-align:center;">' + err.message + '</p>';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+[
+    {
+        "id": "video",
+        "title_en": "Video Production",
+        "title_fr": "Production Vidéo",
+        "title_ar": "الإنتاج السمعي البصري",
+        "icon": "fas fa-video",
+        "desc_en": "Cinematic storytelling that captures the essence of your vision.",
+        "desc_fr": "Un storytelling cinématographique qui capture l'essence de votre vision.",
+        "desc_ar": "سرد قصصي سينمائي يجسد جوهر رؤيتك.",
+        "category": "Production"
+    },
+    {
+        "id": "marketing",
+        "title_en": "Digital Marketing",
+        "title_fr": "Marketing Digital",
+        "title_ar": "التسويق الرقمي",
+        "icon": "fas fa-chart-line",
+        "desc_en": "Data-driven strategies to amplify your brand's global reach.",
+        "desc_fr": "Des stratégies basées sur les données pour amplifier votre portée mondiale.",
+        "desc_ar": "استراتيجيات مبنية على البيانات لتعزيز وصولك العالمي.",
+        "category": "Marketing"
+    },
+    {
+        "id": "branding",
+        "title_en": "Brand Identity",
+        "title_fr": "Identité de Marque",
+        "title_ar": "الهوية البصرية",
+        "icon": "fas fa-pen-nib",
+        "desc_en": "Crafting unique visual identities that stand the test of time.",
+        "desc_fr": "Création d'identités visuelles uniques qui durent dans le temps.",
+        "desc_ar": "صياغة هويات بصرية فريدة تصمد أمام اختبار الزمن.",
+        "category": "Design"
+    },
+    {
+        "id": "ai",
+        "title_en": "AI & Web Solutions",
+        "title_fr": "Solutions Web & IA",
+        "title_ar": "حلول المواقع والذكاء الاصطناعي",
+        "icon": "fas fa-microchip",
+        "desc_en": "Future-ready technology integration for seamless operations.",
+        "desc_fr": "Intégration de technologies futures pour des opérations fluides.",
+        "desc_ar": "تكامل تقنيات مستقبلية لعمليات سلسة.",
+        "category": "Tech"
+    },
+    {
+        "id": "service-1770553729788",
+        "title_en": "Location studio shooting",
+        "category": "Location",
+        "desc_en": "",
+        "icon": "fas fa-star"
+    },
+    {
+        "id": "service-1770553791997",
+        "title_en": "Location studio recording",
+        "category": "location",
+        "desc_en": "",
+        "icon": "fas fa-star"
+    }
+]

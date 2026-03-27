@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Casa Agency - All Projects and Case Studies" id="meta-desc">
+    <title>All Projects | LA CASA AGENCY</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .projects-header {
+            padding: 150px 0 50px;
+            text-align: center;
+        }
+        .projects-filter {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: #fff;
+            padding: 8px 22px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--brand-color, #D4AF37);
+            color: #000;
+            border-color: var(--brand-color, #D4AF37);
+        }
+    </style>
+</head>
+
+<body class="dark-bg">
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation (Dynamic) -->
+    <nav class="navbar glass scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/image_0.png" alt="La Casa Agency" class="nav-logo-img">
+            </a>
+            <ul class="nav-links">
+                <!-- Loaded dynamically by main.js -->
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-switch">
+                    <span class="active" data-lang="en">EN</span>
+                    <span data-lang="fr">FR</span>
+                    <span data-lang="ar">AR</span>
+                </div>
+                <a href="index.html#contact" class="btn-primary small" data-i18n="nav_letstalk">Let's Talk</a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="projects-header">
+        <div class="container">
+            <h4 class="section-subtitle">Our Portfolio</h4>
+            <h1 class="hero-heading"><span class="text-brand">Our</span> Masterpieces</h1>
+            <p class="hero-subline" style="max-width:600px; margin:20px auto; opacity:0.75;">A curated collection of our finest cinematic productions, branding campaigns, and digital experiences.</p>
+        </div>
+    </header>
+
+    <section class="latest-projects-section" style="padding-top:0;">
+        <div class="container">
+            <div class="projects-filter" id="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+            </div>
+            <div id="latest-projects-grid" class="projects-grid">
+                <div class="loading-spinner"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="assets/images/image_0.png" alt="La Casa Agency" class="footer-logo-img">
+            </div>
+            <div class="footer-links">
+                <a href="#" class="dynamic-social-ig">Instagram</a>
+                <a href="#" class="dynamic-social-in">LinkedIn</a>
+                <a href="#" class="dynamic-social-be">Behance</a>
+                <a href="#" class="dynamic-social-wa">WhatsApp</a>
+            </div>
+            <div class="footer-copy dynamic-footer-text">
+                &copy; 2026 La Casa Agency. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const grid = document.getElementById('latest-projects-grid');
+            const filterContainer = document.getElementById('projects-filter');
+            
+            try {
+                const res = await fetch('/api/case-studies');
+                let allProjects = await res.json();
+                
+                // Extract unique categories
+                const categories = [...new Set(allProjects.map(p => p.category).filter(Boolean))];
+                categories.forEach(cat => {
+                    filterContainer.innerHTML += `<button class="filter-btn" data-filter="${cat}">${cat}</button>`;
+                });
+                
+                function renderGrid(filter) {
+                    const filtered = filter === 'all' ? allProjects : allProjects.filter(p => p.category === filter);
+                    
+                    if (filtered.length === 0) {
+                        grid.innerHTML = '<p style="text-align:center; color: #aaa; padding: 60px 0;">No projects in this category yet.</p>';
+                        return;
+                    }
+
+                    grid.innerHTML = filtered.map(p => {
+                        const ytId = window.getYouTubeId ? window.getYouTubeId(p.youtubeUrl) : null;
+                        const thumb = ytId
+                            ? `https://img.youtube.com/vi/${ytId}/hqdefault.jpg`
+                            : (p.image || (p.media && p.media[0]) || 'https://images.unsplash.com/photo-1492691523567-30750375806c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+                        
+                        const hasVideo = !!p.youtubeUrl;
+
+                        return `
+                            <div class="project-card hover-lift animate-on-scroll">
+                                <div class="project-thumbnail" onclick="${hasVideo ? `playInlineVideo(this, '${p.youtubeUrl}', '${p.id}')` : ''}">
+                                    <img src="${thumb}" alt="${p.title}" loading="lazy"
+                                        onerror="this.src='https://images.unsplash.com/photo-1492691523567-30750375806c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                                    ${hasVideo ? '<div class="play-overlay"><i class="fas fa-play"></i></div>' : ''}
+                                </div>
+                                <div class="project-info">
+                                    <span style="color:var(--brand-color,#D4AF37); font-size:0.75rem; letter-spacing:2px; text-transform:uppercase;">${p.category || ''}</span>
+                                    <h3>${p.title}</h3>
+                                    <p>${p.description || p.client || ''}</p>
+                                </div>
+                            </div>
+                        `;
+                    }).join('');
+
+                    if (window.scrollObserver) {
+                        grid.querySelectorAll('.animate-on-scroll').forEach(el => window.scrollObserver.observe(el));
+                    }
+                }
+                
+                renderGrid('all');
+                
+                // Filter click events
+                filterContainer.addEventListener('click', (e) => {
+                    const btn = e.target.closest('.filter-btn');
+                    if (!btn) return;
+                    filterContainer.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    renderGrid(btn.getAttribute('data-filter'));
+                });
+                
+            } catch (e) {
+                grid.innerHTML = '<p style="text-align:center; color:#ff4d4d; padding:60px 0;">Error loading projects. Make sure the server is running.</p>';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+[
+    {
+        "id": "project-001",
+        "title_en": "Luxury Villa Branding",
+        "service": "branding",
+        "client": "Villa Marrakesh",
+        "industry": "Real Estate",
+        "problem": "Lack of cohesive brand identity for a new luxury property.",
+        "solution": "Developed a full visual identity including logo, color palette, and marketing materials.",
+        "results": "Increased bookings by 40% in the first quarter.",
+        "metrics": {
+            "roi": "150%",
+            "growth": "40%",
+            "conversions": "25%"
+        },
+        "featured": true,
+        "image": "assets/portfolio/default-case1.jpg"
+    },
+    {
+        "id": "project-002",
+        "title_en": "E-commerce Optimization",
+        "service": "marketing",
+        "client": "Artisan Goods",
+        "industry": "Retail",
+        "problem": "Low conversion rates on the online store.",
+        "solution": "Implemented SEO improvements and targeted social media campaigns.",
+        "results": "Doubled monthly revenue within 3 months.",
+        "metrics": {
+            "roi": "200%",
+            "growth": "100%",
+            "conversions": "5%"
+        },
+        "featured": true,
+        "image": "assets/portfolio/default-case2.jpg"
+    }
+]

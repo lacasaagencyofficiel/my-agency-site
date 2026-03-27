@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "password123",
+        "role": "super_admin",
+        "name": "Super Admin"
+    },
+    {
+        "id": 2,
+        "username": "editor",
+        "password": "editor123",
+        "role": "editor",
+        "name": "Content Editor"
+    },
+    {
+        "id": 3,
+        "username": "sales",
+        "password": "sales123",
+        "role": "sales",
+        "name": "Sales Rep"
+    }
+]

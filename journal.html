@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Casa Agency - Notre Journal. Insights, tendances, et actualités créatives.">
+    <meta name="keywords" content="blog agence créative, actualités design, marketing digital, tendances créatives">
+    <meta name="author" content="La Casa Agency">
+    <title>Notre Journal | LA CASA AGENCY</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+    <body class="dark-bg">
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/image_0.png" alt="La Casa Agency" class="nav-logo-img">
+            </a>
+            <ul class="nav-links">
+                <!-- Dynamically loaded -->
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-switch">
+                    <span class="active" data-lang="en">EN</span>
+                    <span data-lang="fr">FR</span>
+                    <span data-lang="ar">AR</span>
+                </div>
+                <a href="index.html#contact" class="btn-primary small" data-i18n="nav_letstalk">Let's Talk</a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <style>
+        .projects-filter {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--border-color, rgba(255,255,255,0.1));
+            color: #fff;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: var(--transition, all 0.3s ease);
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--brand-color, #D4AF37);
+            color: #000;
+            border-color: var(--brand-color, #D4AF37);
+        }
+        
+        .journal-section {
+            padding-top: 150px;
+        }
+    </style>
+
+    <!-- Journal Section -->
+    <section id="journal" class="journal-section dark-bg">
+        <div class="container">
+            <div class="section-header text-center">
+                <h1 class="section-title">NOTRE <span class="text-brand">JOURNAL</span></h1>
+                <p class="section-subtitle">Insights, tendances et actualités créatives</p>
+            </div>
+
+            <div class="projects-filter" id="journal-filter">
+                <button class="filter-btn active" data-filter="all">All Articles</button>
+            </div>
+
+            <!-- Journal Container - Articles will be loaded here -->
+            <div id="journal-container" class="journal-grid">
+                <!-- Articles will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="assets/images/image_0.png" alt="La Casa Agency" class="footer-logo-img">
+            </div>
+            <div class="footer-links">
+                <a href="#" class="dynamic-social-ig">Instagram</a>
+                <a href="#" class="dynamic-social-in">LinkedIn</a>
+                <a href="#" class="dynamic-social-be">Behance</a>
+                <a href="#" class="dynamic-social-wa">WhatsApp</a>
+            </div>
+            <div class="footer-copy dynamic-footer-text">
+                &copy; 2026 La Casa Agency. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
